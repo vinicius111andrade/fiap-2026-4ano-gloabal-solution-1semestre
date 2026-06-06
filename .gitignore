@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+app/build/
+**/build/
+
+# Local machine config
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Android generated artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+
+# Kotlin/Android Studio caches
+.kotlin/
+
+# Signing and secrets
+*.jks
+*.keystore
+*.properties.local

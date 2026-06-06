@@ -1,0 +1,137 @@
+package br.com.fiap.spaceconnect.data.mock
+
+import br.com.fiap.spaceconnect.domain.model.ExperienceType
+import br.com.fiap.spaceconnect.domain.model.SpaceExperience
+
+object MockSpaceData {
+    val experiences = listOf(
+        SpaceExperience(
+            id = "exp-001",
+            title = "Blue Horizon Suborbital",
+            operatorName = "Blue Horizon",
+            type = ExperienceType.SUBORBITAL,
+            description = "Voo suborbital com alguns minutos de microgravidade e vista panoramica da curvatura da Terra.",
+            price = 450000.0,
+            durationDays = 3,
+            altitudeKm = 106,
+            includedItems = listOf("Treinamento basico", "Traje pressurizado", "Seguro premium", "Hospedagem pre-voo"),
+            requirements = listOf("18 anos ou mais", "Aprovacao medica", "Passaporte valido"),
+            availableDates = listOf("12/08/2026", "18/09/2026", "03/11/2026"),
+            rating = 4.8,
+            isFeatured = true,
+            accentColor = 0xFF35D6FF
+        ),
+        SpaceExperience(
+            id = "exp-002",
+            title = "Virgin Edge Experience",
+            operatorName = "Virgin Galactic",
+            type = ExperienceType.SUBORBITAL,
+            description = "Experiencia premium de bordo com preparacao guiada e voo suborbital em aeronave espacial.",
+            price = 600000.0,
+            durationDays = 4,
+            altitudeKm = 90,
+            includedItems = listOf("Treinamento presencial", "Equipamentos", "Concierge", "Registro audiovisual"),
+            requirements = listOf("Avaliacao cardiologica", "Termo de risco", "Passaporte valido"),
+            availableDates = listOf("04/10/2026", "22/11/2026"),
+            rating = 4.7,
+            isFeatured = true,
+            accentColor = 0xFFFF6B8A
+        ),
+        SpaceExperience(
+            id = "exp-003",
+            title = "Orbital Week Expedition",
+            operatorName = "Axiom Orbit",
+            type = ExperienceType.ORBITAL,
+            description = "Sete dias em orbita baixa terrestre com rotina de observacao, pesquisa leve e comunicacao com a Terra.",
+            price = 55000000.0,
+            durationDays = 14,
+            altitudeKm = 408,
+            includedItems = listOf("Treinamento intensivo", "Lancamento orbital", "Suporte medico", "Seguro especializado"),
+            requirements = listOf("Treinamento completo", "Aprovacao medica avancada", "Documentacao internacional"),
+            availableDates = listOf("15/03/2027", "07/06/2027"),
+            rating = 4.9,
+            isFeatured = true,
+            accentColor = 0xFF8B7CFF
+        ),
+        SpaceExperience(
+            id = "exp-004",
+            title = "ISS Commercial Stay",
+            operatorName = "Orbital Habitat Co.",
+            type = ExperienceType.SPACE_STATION,
+            description = "Estadia comercial simulada em estacao espacial, com agenda de pesquisa e transmissao educacional.",
+            price = 68000000.0,
+            durationDays = 21,
+            altitudeKm = 408,
+            includedItems = listOf("Modulo habitacional", "Treinamento de emergencia", "Comunicacao ao vivo", "Experimentos guiados"),
+            requirements = listOf("Perfil psicologico aprovado", "Treinamento orbital", "Seguro internacional"),
+            availableDates = listOf("19/08/2027"),
+            rating = 5.0,
+            isFeatured = false,
+            accentColor = 0xFF2DE3A6
+        ),
+        SpaceExperience(
+            id = "exp-005",
+            title = "Lunar Flyby Preview",
+            operatorName = "Deep Space Ventures",
+            type = ExperienceType.LUNAR_FLYBY,
+            description = "Reserva antecipada para futuro sobrevoo lunar comercial com trajetoria de retorno livre.",
+            price = 120000000.0,
+            durationDays = 12,
+            altitudeKm = 384400,
+            includedItems = listOf("Planejamento de missao", "Treinamento profundo", "Seguro espacial", "Equipe dedicada"),
+            requirements = listOf("Processo medico completo", "Treinamento de longa duracao", "Aprovacao juridica"),
+            availableDates = listOf("Previsao 2029"),
+            rating = 4.6,
+            isFeatured = false,
+            accentColor = 0xFFFFB84D
+        ),
+        SpaceExperience(
+            id = "exp-006",
+            title = "Astronaut Training Camp",
+            operatorName = "Space Academy",
+            type = ExperienceType.ASTRONAUT_TRAINING,
+            description = "Imersao de treinamento astronauta com simuladores, centrifuga leve e piscina de neutral buoyancy.",
+            price = 38000.0,
+            durationDays = 5,
+            altitudeKm = null,
+            includedItems = listOf("Simuladores", "Instrutores", "Uniforme", "Certificado"),
+            requirements = listOf("16 anos ou mais", "Condicao fisica basica", "Autorizacao se menor de idade"),
+            availableDates = listOf("08/07/2026", "16/08/2026", "12/12/2026"),
+            rating = 4.5,
+            isFeatured = false,
+            accentColor = 0xFF54E0C7
+        ),
+        SpaceExperience(
+            id = "exp-007",
+            title = "Zero-G Premium Flight",
+            operatorName = "Gravity Zero",
+            type = ExperienceType.ASTRONAUT_TRAINING,
+            description = "Voo parabolico de microgravidade para introducao pratica a sensacao de flutuar.",
+            price = 9500.0,
+            durationDays = 1,
+            altitudeKm = 10,
+            includedItems = listOf("Briefing", "Voo parabolico", "Equipe medica", "Fotos"),
+            requirements = listOf("Documento oficial", "Declaracao medica simples"),
+            availableDates = listOf("29/06/2026", "30/07/2026", "28/08/2026"),
+            rating = 4.4,
+            isFeatured = false,
+            accentColor = 0xFFFFD166
+        ),
+        SpaceExperience(
+            id = "exp-008",
+            title = "Research Companion Orbit",
+            operatorName = "Nova Orbital",
+            type = ExperienceType.ORBITAL,
+            description = "Assento comercial associado a missao de pesquisa privada em orbita baixa.",
+            price = 48000000.0,
+            durationDays = 10,
+            altitudeKm = 420,
+            includedItems = listOf("Treinamento cientifico", "Carga pessoal limitada", "Suporte 24h", "Relatorio de missao"),
+            requirements = listOf("Ensaios em simulador", "Aprovacao medica", "Vistos e documentos"),
+            availableDates = listOf("11/02/2027", "09/05/2027"),
+            rating = 4.7,
+            isFeatured = false,
+            accentColor = 0xFF7AE582
+        )
+    )
+}
