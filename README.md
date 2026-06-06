@@ -560,7 +560,11 @@ Tambem e possivel abrir o projeto no Android Studio e executar o modulo `app` no
 
 ## Integrantes
 
-Adicionar nomes e RMs dos integrantes do grupo.
+- Ana Julia de Oliveira Claudino - RM 97771
+- Giulianna Conceicao Variano - RM 552472
+- Henrique Franco da Paz - RM 95705
+- Rodrigo Jose Galvao Calado - RM 98270
+- Vinicius de Melo Andrade - RM 550959
 
 ## Licenca
 
