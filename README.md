@@ -2,6 +2,9 @@
 
 Marketplace mobile para experiencias de turismo espacial, desenvolvido como prototipo funcional Android nativo em Kotlin para a Global Solution FIAP 2026.
 
+<img width="1080" height="2424" alt="Screenshot_1780783610" src="https://github.com/user-attachments/assets/fe2d38ee-065b-417c-96aa-84cf7bdfd75c" />
+
+
 ## Fonte De Verdade Do Projeto
 
 Este documento e a referencia principal do projeto. Ele define a proposta, o escopo do MVP, a arquitetura, as funcionalidades implementadas, os criterios de entrega e as instrucoes de execucao.
